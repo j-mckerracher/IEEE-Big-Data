@@ -24,8 +24,7 @@ function img(id: string, level: string): string {
   return `/demo/image_${id}_${level}.jpg`;
 }
 
-// Sourced from public/demo/summary.json, produced by Preeti for the
-// STRIDE compression-level demo (see main.tex results tables).
+// Sourced from public/demo/summary.json.
 export const DEMO_IMAGES: DemoImage[] = [
   {
     id: 'img_1',
